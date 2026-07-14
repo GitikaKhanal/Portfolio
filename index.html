@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gitika Khanal | Portfolio</title>
+    <meta name="description" content="Portfolio of Gitika Khanal, a passionate Frontend Developer specializing in React.js, JavaScript, Tailwind CSS, Bootstrap, and modern web design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Elements -->
+    <div class="blob-glow blob-1" id="blob1"></div>
+    <div class="blob-glow blob-2" id="blob2"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span>Gitika</span><span class="dot">.</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="hero-subtitle">Welcome to my space</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Gitika Khanal</span>
+                    </h1>
+                    <h2 class="hero-typing">I craft <span class="typing-text" id="typingText"></span></h2>
+                    <p class="hero-description">
+                        A creative Frontend Developer who loves building visually stunning, responsive, and user-centric web applications. I turn complex problems into elegant, pixel-perfect digital experiences.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/GitikaKhanal" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/gitika-khanal-02a478344/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-container reveal">
+                    <div class="image-wrapper">
+                        <img src="image.jpg" alt="Gitika Khanal" class="profile-img">
+                        <div class="image-overlay-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info reveal">
+                        <h3>Passionate Developer & Creator</h3>
+                        <p>
+                            I am a frontend developer based in Nepal, dedicated to building and designing modern digital solutions. My journey in web development started with a curiosity for how things work on the internet, which quickly evolved into a passion for styling and structuring interfaces.
+                        </p>
+                        <p>
+                            With a strong foundation in modern frontend methodologies, I focus on clean code, semantic layout structure, and rich transitions. I love staying up-to-date with emerging technologies and translating design ideas into clean, functional websites.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name:</span>
+                                <span class="detail-value">Gitika Khanal</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-value">gitikakhanal@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Role:</span>
+                                <span class="detail-value">React & Frontend Developer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-value">Nepal</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats reveal">
+                        <div class="stat-card">
+                            <span class="stat-num" data-val="12">0</span><span class="stat-plus">+</span>
+                            <span class="stat-title">Completed Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" data-val="1.5">0</span><span class="stat-plus">k+</span>
+                            <span class="stat-title">Hours Coding</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" data-val="5">0</span><span class="stat-plus">+</span>
+                            <span class="stat-title">Technologies Mastered</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" data-val="100">0</span><span class="stat-plus">%</span>
+                            <span class="stat-title">Dedication Rate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">My Toolkit</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Javascript Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon js-icon">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h3 class="skill-name">JavaScript</h3>
+                        <p class="skill-desc">Dynamic logic, ES6+, async/await, APIs, and DOM manipulation.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+
+                    <!-- React.js Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon react-icon">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <h3 class="skill-name">React.js</h3>
+                        <p class="skill-desc">Component-driven architecture, hooks, state management, and SPAs.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 80%;"></div>
+                        </div>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+
+                    <!-- Tailwind CSS Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon tailwind-icon">
+                            <!-- Tailwind SVG icon -->
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="svg-inline-icon">
+                                <path d="M12 6.036c-2.667 0-4.333 1.333-5 4 1.333-2 2.833-2.667 4.5-2 1.025.411 1.758 1.157 2.569 1.98C15.422 11.354 16.924 12.875 20 12.875c2.667 0 4.333-1.333 5-4-1.333 2-2.833 2.667-4.5 2-.991-.396-1.705-1.123-2.486-1.921C16.818 7.697 15.352 6.036 12 6.036zm-5 6.839c-2.667 0-4.333 1.333-5 4 1.333-2 2.833-2.667 4.5-2 1.025.41 1.758 1.156 2.569 1.979 1.353 1.373 2.855 2.896 5.931 2.896 2.667 0 4.333-1.333 5-4-1.333 2-2.833 2.667-4.5 2-.991-.397-1.705-1.124-2.486-1.921-1.2-.175-2.666-1.833-6-1.833z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Tailwind CSS</h3>
+                        <p class="skill-desc">Utility-first workflow, custom design systems, and responsive designs.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 90%;"></div>
+                        </div>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+
+                    <!-- Bootstrap Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon bootstrap-icon">
+                            <i class="fa-brands fa-bootstrap"></i>
+                        </div>
+                        <h3 class="skill-name">Bootstrap</h3>
+                        <p class="skill-desc">Grid layouts, pre-styled UI elements, and quick responsive prototyping.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+
+                    <!-- HTML5 Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon html-icon">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <h3 class="skill-name">HTML5</h3>
+                        <p class="skill-desc">Semantic document structures, accessibility, and SEO fundamentals.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 95%;"></div>
+                        </div>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+
+                    <!-- CSS3 Card -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon css-icon">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <h3 class="skill-name">CSS3</h3>
+                        <p class="skill-desc">Flexbox, CSS Grid, custom layouts, gradients, animations, and transitions.</p>
+                        <div class="skill-level-bar">
+                            <div class="skill-level" style="width: 90%;"></div>
+                        </div>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">My Works</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Filter Tags -->
+                <div class="project-filters reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="react">React.js</button>
+                    <button class="filter-btn" data-filter="js">JavaScript</button>
+                    <button class="filter-btn" data-filter="css">HTML/CSS</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 (React) -->
+                    <div class="project-card reveal" data-category="react">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder-img react-project-bg">
+                                <div class="proj-icon"><i class="fa-brands fa-react"></i></div>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="proj-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="proj-link-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">React.js & Tailwind CSS</span>
+                            <h3 class="project-title">DevSpace Social</h3>
+                            <p class="project-desc">A micro-blogging and networking platform for developers. Includes post creation, markdown support, syntax highlighting, and profile customizations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (JS) -->
+                    <div class="project-card reveal" data-category="js">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder-img js-project-bg">
+                                <div class="proj-icon"><i class="fa-brands fa-js"></i></div>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="proj-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="proj-link-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">JavaScript & Web Speech API</span>
+                            <h3 class="project-title">Voice Task Manager</h3>
+                            <p class="project-desc">An interactive to-do list powered by voice commands. Users can add, complete, and delete tasks by speaking directly to the browser.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (React) -->
+                    <div class="project-card reveal" data-category="react">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder-img react-project-bg2">
+                                <div class="proj-icon"><i class="fa-brands fa-react"></i></div>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="proj-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="proj-link-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">React.js & Bootstrap</span>
+                            <h3 class="project-title">SaaS Analytics Dashboard</h3>
+                            <p class="project-desc">A premium admin dashboard for tracking business metrics, revenue, and active subscriptions with customizable charts and detailed tables.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 (HTML/CSS) -->
+                    <div class="project-card reveal" data-category="css">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder-img css-project-bg">
+                                <div class="proj-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="proj-link-icon" aria-label="View Code"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="proj-link-icon" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">HTML & Custom CSS</span>
+                            <h3 class="project-title">Space Tourism Concept</h3>
+                            <p class="project-desc">A highly visual landing page experience for space travels. Built with standard HTML, custom CSS animations, grids, and premium hover effects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Get in touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Let's create something together</h3>
+                        <p class="contact-text">
+                            I am currently open to freelance opportunities, frontend developer positions, or collaboration on exciting web projects. Drop me a line, and let's turn your vision into reality.
+                        </p>
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>gitikakhanal@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Kathmandu, Nepal</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-calendar"></i></div>
+                                <div>
+                                    <h4>Availability</h4>
+                                    <p>Open for new projects</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container reveal">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" class="form-control" required placeholder=" ">
+                                <label for="name" class="form-label">Full Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" class="form-control" required placeholder=" ">
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" class="form-control" required placeholder=" ">
+                                <label for="subject" class="form-label">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" class="form-control" rows="5" required placeholder=" "></textarea>
+                                <label for="message" class="form-label">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                        <!-- Success Message -->
+                        <div class="success-message" id="successMsg">
+                            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <h3>Thank You!</h3>
+                            <p>Your message has been sent successfully. Gitika will get back to you shortly.</p>
+                            <button class="btn btn-secondary btn-sm" id="resetFormBtn">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container footer-content">
+            <p class="copyright">&copy; <span id="currentYear">2026</span> Gitika Khanal. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/GitikaKhanal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/gitika-khanal-02a478344/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
